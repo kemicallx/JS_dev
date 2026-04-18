@@ -63,6 +63,7 @@ div.appendChild(p);
 
 //Add event listeners for listening to events such as click, mouseover, etc.
 //CLICK EVENT
+//Added comment line for test branch
 const button = document.querySelector(".btn");
 button.addEventListener("click", function() {
     alert("Button was clicked!");
