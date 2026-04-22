@@ -69,6 +69,12 @@ button.addEventListener("click", function() {
     console.log("Button was clicked!");
 });
 
+//SignUp Button submit event
+const signUpButton = document.querySelector(".signup");
+signUpButton.addEventListener("click", function() {
+    window.location.href = "./signup.html";
+});
+
 //SUBMIT EVENT
 const form = document.querySelector("form");
 const log = document.querySelector("#log");

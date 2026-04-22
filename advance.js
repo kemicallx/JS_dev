@@ -8,9 +8,9 @@
 
 // console.log(`The sum is: ${add_numbs(5, 10)}`); // The sum is: 15
 
-// function add(a, b) {
-//     return a + b;
-// }
+ function add(a, b) {
+     return a + b;
+ }
 
 // function multiply(a, b) {
 //     return a * b;
@@ -20,13 +20,16 @@
 //     return operation(a, b);
 // }
 
+let ArrowCalc = (a, b, operation) => operation(a, b);
+console.log(`The arrow function result of addition is: ${ArrowCalc(5, 10, add)}`); // The result of addition is: 15
+
 // console.log(`The result of addition is: ${calculate(5, 10, add)}`); // The result of addition is: 15
 // console.log(`The result of multiplication is: ${calculate(5, 10, multiply)}`); // The result of multiplication is: 50
 
 
 // //arrow function
 
-// let addition = (a, b) => a + b;
+// let addition = (a, b) => a + b; //same as function addition (a, b) { return a + b; }
 // let multiplication = (a, b) => a * b;
 // console.log(`The arrow function result of addition is: ${addition(5, 10)}`); // The result of addition is: 15
 // console.log(`The arrow function result of multiplication is: ${multiplication(5, 10)}`); // The result of multiplication is: 50
